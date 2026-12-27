@@ -21,6 +21,6 @@ Live Demo & Getting Started
 
 live image of demo 
 
-![Screenshot_2026-12-27-21-07-09-520.jpeg]
+![](Screenshot_2026-12-27-21-07-09-520.jpeg)
 
  
