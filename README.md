@@ -19,4 +19,7 @@ Live Demo & Getting Started
 3. Click as fast as possible once it turns green to record your time in `ms`.
 4. Click again to start another round, or click Reset Scores to clear your stats and history.
 
+live image of demo 
+[Screenshot_2026-12-27-21-07-09-520.jpeg]
+
  
