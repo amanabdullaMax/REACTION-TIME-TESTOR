@@ -1,10 +1,22 @@
 # REACTION-TIME-TESTOR
 
-Reaction Time Tester is a tool  written in plain HTML, CSS, and straightforward JavaScript with no frameworks, external libraries, or build tools. You click to start a round, wait through a random delay from 1000 ms to 3500 ms while the box stays red, and click as fast as possible once it turns green.
 
-Features:
-- Random wait delay between 1000 ms and 3500 ms before switching to green
-- Early click detection that stops the timer and flags clicks made while still waiting
-- Best time, average time, and total attempt count in milliseconds
-- Recent attempts list showing up to eight recent runs with round numbers
-- Reset button that clears session scores, stops active timers, and resets the box
+A lightweight browser-based reaction time game built with plain HTML, CSS, and JavaScript—no frameworks, external libraries, or build steps required.
+
+Description
+
+Reaction Time Tester measures how quickly you respond to a visual cue. When you start a round, the pad switches to a waiting state for a random delay between 1,000 ms and 3,500 ms before turning green (`CLICK NOW!`). Clicking too early flags the attempt as a false start and resets the round, while clicking after the cue records your reaction time in milliseconds, updates your best and average scores, and logs up to your eight most recent attempts.
+
+Live Demo & Getting Started
+
+- Live site: [https://reaction-time-testor.vercel.app](https://reaction-time-testor.vercel.app)
+- Run locally: Clone or download the repository and open `index.html` in any modern web browser.
+
+ How to Play
+
+1. Click Click here to start inside the test pad to begin waiting.
+2. Wait for the pad to turn green and display CLICK NOW! (clicking early triggers a *Too soon!* warning).
+3. Click as fast as possible once it turns green to record your time in `ms`.
+4. Click again to start another round, or click Reset Scores to clear your stats and history.
+
+ 
