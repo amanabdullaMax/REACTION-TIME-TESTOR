@@ -20,6 +20,7 @@ Live Demo & Getting Started
 4. Click again to start another round, or click Reset Scores to clear your stats and history.
 
 live image of demo 
-[Screenshot_2026-12-27-21-07-09-520.jpeg]
+
+![Screenshot_2026-12-27-21-07-09-520.jpeg]
 
  
