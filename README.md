@@ -19,6 +19,10 @@ Live Demo & Getting Started
 3. Click as fast as possible once it turns green to record your time in `ms`.
 4. Click again to start another round, or click Reset Scores to clear your stats and history.
 
+AI Usage
+
+I used AI for errors fixing and fix bugs while building  like `paintPad` state and text updates, clearing `timerId` on early clicks and resets so old timers don't fire late, keeping the round states (`idle`, `waiting`, `ready`, `done`, `early`) from overlapping, updating `bestOut`, `avgOut`, and `countOut` properly, and rendering `logList` without broken HTML or wrong round numbers. 
+
 live image of demo 
 
 ![](Screenshot_2026-12-27-21-07-09-520.jpeg)
